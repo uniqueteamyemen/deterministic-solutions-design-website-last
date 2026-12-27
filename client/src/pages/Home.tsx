@@ -87,6 +87,18 @@ export const portfolio = [
     tier: "product",
     external: true,
   },
+  {
+    no: "06",
+    readiness: "Production platform",
+    name: "AsOfGate",
+    title: "Deterministic verification for financial commitments.",
+    copy: "A pure TypeScript, zero-LLM, zero-retention engine that verifies financial commitments against an explicit as-of date and declared due_date_basis. Returns reproducible SHA-256 receipts and surfaces conflicts instead of guessing; it does not infer policy or prove legal intent.",
+    tags: ["Deterministic", "Zero-LLM", "Verification", "Live API"],
+    href: "https://asofgate.deterministicsolutionsdesign.com/",
+    action: "Open AsOfGate",
+    tier: "product",
+    external: true,
+  },
 ];
 
 export const evidencePrinciples = [
